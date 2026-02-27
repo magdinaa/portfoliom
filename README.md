@@ -1,0 +1,2 @@
+# portfoliom
+veidoju datorikas darbu
